@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "author": "LED Dice Mini Project",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 220,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_tl",
+      "top": -110,
+      "left": 65,
+      "attrs": { "color": "red", "label": "TL (D2)" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_ml",
+      "top": -40,
+      "left": 65,
+      "attrs": { "color": "red", "label": "ML (D3)" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_bl",
+      "top": 30,
+      "left": 65,
+      "attrs": { "color": "red", "label": "BL (D4)" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_c",
+      "top": -40,
+      "left": 125,
+      "attrs": { "color": "red", "label": "C (D5)" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_tr",
+      "top": -110,
+      "left": 185,
+      "attrs": { "color": "red", "label": "TR (D6)" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_mr",
+      "top": -40,
+      "left": 185,
+      "attrs": { "color": "red", "label": "MR (D7)" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_br",
+      "top": 30,
+      "left": 185,
+      "attrs": { "color": "red", "label": "BR (D8)" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_tl",
+      "top": 125,
+      "left": -30,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_ml",
+      "top": 125,
+      "left": 25,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_bl",
+      "top": 125,
+      "left": 80,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_c",
+      "top": 125,
+      "left": 135,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_tr",
+      "top": 125,
+      "left": 190,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_mr",
+      "top": 125,
+      "left": 245,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_br",
+      "top": 125,
+      "left": 300,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_roll",
+      "top": 270,
+      "left": -130,
+      "attrs": { "color": "green", "label": "ROLL" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 250,
+      "left": 325,
+      "attrs": { "volume": "0.5" }
+    }
+  ],
+  "connections": [
+    [ "uno:2", "r_tl:1", "orange", [ "v0" ] ],
+    [ "r_tl:2", "led_tl:A", "orange", [ "v0" ] ],
+    [ "led_tl:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "uno:3", "r_ml:1", "orange", [ "v0" ] ],
+    [ "r_ml:2", "led_ml:A", "orange", [ "v0" ] ],
+    [ "led_ml:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "uno:4", "r_bl:1", "orange", [ "v0" ] ],
+    [ "r_bl:2", "led_bl:A", "orange", [ "v0" ] ],
+    [ "led_bl:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "uno:5", "r_c:1", "orange", [ "v0" ] ],
+    [ "r_c:2", "led_c:A", "orange", [ "v0" ] ],
+    [ "led_c:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "uno:6", "r_tr:1", "orange", [ "v0" ] ],
+    [ "r_tr:2", "led_tr:A", "orange", [ "v0" ] ],
+    [ "led_tr:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "uno:7", "r_mr:1", "orange", [ "v0" ] ],
+    [ "r_mr:2", "led_mr:A", "orange", [ "v0" ] ],
+    [ "led_mr:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "uno:8", "r_br:1", "orange", [ "v0" ] ],
+    [ "r_br:2", "led_br:A", "orange", [ "v0" ] ],
+    [ "led_br:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "uno:9", "btn_roll:1.l", "green", [ "v0" ] ],
+    [ "btn_roll:2.l", "uno:GND.2", "black", [ "v0" ] ],
+
+    [ "uno:10", "bz1:2", "blue", [ "v0" ] ],
+    [ "bz1:1", "uno:GND.3", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
+
