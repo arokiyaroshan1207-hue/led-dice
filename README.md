@@ -6,9 +6,13 @@ A 7-LED digital dice simulator built in C for Arduino Uno (compatible with **Wok
 - Debounced push button (`INPUT_PULLUP`) for single-roll-per-press behavior.
 - Piezo buzzer sound feedback for startup check, rolling ticks, and final face chime.
 
+## Simulation Output
+![Wokwi LED Dice Simulation](assets/wokwi-simulation.jpg)
+
 ## Files
 - `led_dice.ino` — Complete C/Arduino source code.
 - `diagram.json` — Ready-to-run Wokwi circuit diagram with the 7 LEDs positioned in a dice layout.
+- `assets/wokwi-simulation.jpg` — Wokwi simulation output screenshot.
 
 ## Pinout & Wiring
 
